@@ -1,0 +1,12 @@
+
+{
+    "id": 3,
+    "name": "abdirahman",
+    "city": "moqdisho",
+    "orders":[
+        {"id": 4, "product": "telephone", "quantity": 2},
+        {"id": 5, "product": "televition", "quantity":3}
+    ]
+        
+    
+    }
